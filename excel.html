@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="verde">
+
+<header class="banner">
+    <div class="logo-area">
+        <img src="logo.png" class="logo">
+        <h1>Sitio Web Educativo</h1>
+    </div>
+   <nav class="menu">
+    <a href="pagina3.html">Inicio</a>
+    <a href="word.html">Word</a>
+    <a href="excel.html" class="activo">Excel</a>
+    <a href="powerpoint.html">PowerPoint</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+</header>
+<section>
+   <div class="video-banner">
+  <video autoplay loop muted playsinline>
+    <source src="bexcel.mp4" type="video/mp4">
+  </video>
+</div>
+</section>
+
+<div class="submenu-esquina verde">
+    <button onclick="mostrarModulo(1)"> Módulo 1</button>
+    <button onclick="mostrarModulo(2)"> Módulo 2</button>
+    <button onclick="mostrarModulo(3)"> Módulo 3</button>
+    <button onclick="mostrarModulo(4)"> Módulo 4</button>
+    <button onclick="mostrarModulo(5)"> Módulo 5</button>
+</div>
+<section class="contenedor">
+
+<div id="modulo1" class="modulo verde">
+        <div class="card-info sabias-que">
+    <h2>🤔 ¿Sabías que?</h2>
+    <p>
+        Una hoja de Excel tiene más de 17 mil millones 
+        de celdas para organizar información.
+    </p>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué es Microsoft Excel?</h2>
+            <p>
+                Microsoft Excel es un programa que permite organizar, calcular
+                y analizar datos mediante tablas llamadas hojas de cálculo.
+                Es muy usado para listas, notas, promedios y presupuestos.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="excel1.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>La hoja de cálculo</h2>
+            <p>
+                Una hoja de cálculo está formada por una cuadrícula compuesta
+                de filas y columnas. La intersección entre una fila y una
+                columna se llama celda.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="excel2.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué son las filas?</h2>
+            <p>
+                Las filas son líneas horizontales que van de izquierda a
+                derecha en la hoja de cálculo. Se identifican con números.
+            </p>
+
+            <ul>
+                <li>Están numeradas: 1, 2, 3, 4, etc.</li>
+                <li>Permiten organizar datos de forma horizontal.</li>
+                <li>Ejemplo: una fila puede contener los datos de un estudiante.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel3.jpg">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué son las columnas?</h2>
+            <p>
+                Las columnas son líneas verticales que van de arriba hacia
+                abajo en la hoja de cálculo. Se identifican con letras.
+            </p>
+
+            <ul>
+                <li>Se identifican con letras: A, B, C, D, etc.</li>
+                <li>Permiten organizar datos de forma vertical.</li>
+                <li>Ejemplo: una columna puede contener nombres o notas.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel4.jpg">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué es una celda?</h2>
+            <p>
+                Una celda es la intersección entre una fila y una columna.
+                Es el espacio donde se escriben los datos en Excel.
+            </p>
+
+            <ul>
+                <li>Cada celda tiene una dirección: A1, B3, C5.</li>
+                <li>La letra indica la columna y el número indica la fila.</li>
+                <li>En las celdas se pueden escribir números, texto o fórmulas.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel5.jpg">
+        </div>
+    </div>
+    <div class="medio">
+
+       <div class="card">
+            <h3>📹 Video educativo</h3>
+           <iframe 
+             src="https://player.vimeo.com/video/1161208226?badge=0&autopause=0" 
+             frameborder="0" 
+             allow="autoplay; fullscreen; picture-in-picture"
+             title="Módulo 1">
+            </iframe>
+
+        </div>
+
+        <div class="card juego-grande">
+            <h3>🎮 Juego interactivo</h3>
+            <iframe src="https://scratch.mit.edu/projects/1269292815/embed" 
+             allowtransparency="true" 
+             frameborder="0" 
+             scrolling="no" 
+             allowfullscreen>
+            </iframe>
+       </div>
+    </div>
+</div>
+
+<div id="modulo2" class="modulo verde oculto">
+    <div class="card-info sabias-que">
+    <h2>🤔 ¿Sabías que?</h2>
+    <p>
+        La función SUMA puede calcular totales en 
+        segundos sin necesidad de usar calculadora.
+    </p>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué son las funciones en Excel?</h2>
+            <p>
+                Las funciones son fórmulas que permiten realizar cálculos
+                de forma automática, facilitando el trabajo con números.
+                Estas se encuentran ubicadas en la pestaña <b>Fórmulas</b>.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="excel6.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Función SUMA</h2>
+            <p>
+                La función SUMA permite agregar varios números y obtener
+                un resultado total.
+            </p>
+
+            <ul>
+                <li><b>Estructura:</b> =SUMA(A1:A5)</li>
+                <li>Suma los valores de las celdas seleccionadas.</li>
+                <li>Se usa para totales de notas, gastos o cantidades.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-suma.jpeg">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Función PROMEDIO</h2>
+            <p>
+                La función PROMEDIO calcula el valor promedio de varios números.
+            </p>
+
+            <ul>
+                <li><b>Estructura:</b> =PROMEDIO(A1:A5)</li>
+                <li>Se usa para calcular promedios de notas.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-promedio.jpeg">
+        </div>
+    </div>
+<div class="medio">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+            <iframe 
+             src="https://player.vimeo.com/video/1161207623?badge=0&autopause=0"
+             frameborder="0" 
+             allow="autoplay; fullscreen; picture-in-picture"
+             title="Módulo 2">
+            </iframe>
+
+        </div>
+
+        <div class="card juego-grande">
+            <h3>🎮 Juego interactivo</h3>
+            <iframe src="https://scratch.mit.edu/projects/1270275047/embed" 
+             allowtransparency="true" 
+             frameborder="0" 
+             scrolling="no" 
+             allowfullscreen>
+            </iframe>
+    </div>
+    </div>
+</div>
+<div id="modulo3" class="modulo verde oculto">
+    <div class="card-info sabias-que">
+    <h2>🤔 ¿Sabías que?</h2>
+    <p>
+       Usar colores y formatos adecuados en Excel 
+       ayuda a entender mejor los datos y evitar errores.
+    </p>
+    </div>
+
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué es el formato de celdas?</h2>
+            <p>
+                El formato de celdas permite cambiar la apariencia de los datos
+                para que sean más claros y fáciles de entender.
+                Muchas de estas opciones se encuentran en la pestaña
+                <b>Inicio</b>, aunque también se puede hacer clic derecho
+                sobre una celda y seleccionar la opción
+                <b>Formato de celdas</b>.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-formato-celdas.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Formato de número</h2>
+            <p>
+                El formato de número permite definir cómo se muestran los
+                valores dentro de una celda.
+            </p>
+
+            <ul>
+                <li><b>Número:</b> Muestra valores numéricos normales.</li>
+                <li><b>Moneda:</b> Representa valores de dinero.</li>
+                <li><b>Porcentaje:</b> Muestra valores en forma de porcentaje.</li>
+                <li><b>Fecha:</b> Presenta fechas en distintos formatos.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-formato-numero.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Color de celdas</h2>
+            <p>
+                El color ayuda a resaltar información importante dentro
+                de la hoja de cálculo.
+            </p>
+
+            <ul>
+                <li><b>Color de relleno:</b> Cambia el fondo de la celda.</li>
+                <li><b>Color del texto:</b> Modifica el color de las letras.</li>
+                <li>Se recomienda usar colores claros para una mejor lectura.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-color-celdas.png">
+        </div>
+    </div>
+<div class="medio">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+            <iframe 
+             src="https://player.vimeo.com/video/1161207024?badge=0&autopause=0"
+             frameborder="0" 
+             allow="autoplay; fullscreen; picture-in-picture"
+             title="Módulo 3">
+            </iframe>
+
+        </div>
+
+        <div class="card juego-grande">
+            <h3>🎮 Juego interactivo</h3>
+            <iframe src="https://scratch.mit.edu/projects/1270769391/embed" 
+             allowtransparency="true" 
+             frameborder="0" 
+             scrolling="no" 
+             allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
+<div id="modulo4" class="modulo verde oculto">
+    <div class="card-info sabias-que">
+    <h2>🤔 ¿Sabías que?</h2>
+    <p>
+        Un gráfico permite entender la información hasta 
+        un 60% más rápido que solo con números.
+    </p>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué es un gráfico en Excel?</h2>
+            <p>
+                Un gráfico es una representación visual de los datos que
+                permite comprender la información de manera más rápida
+                y sencilla. Los gráficos ayudan a comparar valores,
+                observar cambios y analizar resultados.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-grafico1.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Tipos de gráficos sencillos</h2>
+            <ul>
+                <li><b>Gráfico de columnas:</b> Compara cantidades mediante barras verticales.</li>
+                <li><b>Gráfico de barras:</b> Usa barras horizontales para comparar datos.</li>
+                <li><b>Gráfico circular:</b> Representa datos en porcentajes.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-grafico2.jpg">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Pasos para crear un gráfico</h2>
+            <ol>
+                <li>Seleccionar los datos.</li>
+                <li>Ir a la pestaña <b>Insertar</b>.</li>
+                <li>Elegir el tipo de gráfico.</li>
+                <li>Personalizar el título y colores.</li>
+            </ol>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-grafico3.jpg">
+        </div>
+    </div>
+<div class="medio">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+            <iframe 
+             src="https://player.vimeo.com/video/1161206088?badge=0&autopause=0" 
+             frameborder="0" 
+             allow="autoplay; fullscreen; picture-in-picture"
+             title="Módulo 4">
+            </iframe>
+
+        </div>
+
+        <div class="card juego-grande">
+            <h3>🎮 Juego interactivo</h3>
+            <iframe src="https://scratch.mit.edu/projects/1270784764/embed" 
+             allowtransparency="true"  
+             frameborder="0" 
+             scrolling="no" 
+             allowfullscreen></iframe>
+        </div>
+    </div>
+</div>
+<div id="modulo5" class="modulo verde oculto">
+    <div class="card-info sabias-que">
+    <h2>🤔 ¿Sabías que?</h2>
+    <p>
+        Ordenar datos en Excel facilita encontrar 
+        información importante en listas largas.
+    </p>
+    </div>
+
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>¿Qué significa ordenar datos?</h2>
+            <p>
+                Ordenar datos en Excel permite organizar la información
+                de manera lógica, facilitando su lectura y análisis.
+                Los datos se pueden ordenar por texto, números o fechas.
+            </p>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-ordenar1.jpg">
+        </div>
+    </div>
+
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Ordenar datos de A-Z</h2>
+            <p>
+                La opción A-Z organiza los datos de forma ascendente.
+            </p>
+            <ul>
+                <li>Texto: de la A a la Z.</li>
+                <li>Números: del menor al mayor.</li>
+                <li>Fechas: de la más antigua a la más reciente.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-ordenar2.png">
+        </div>
+    </div>
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Ordenar datos de Z-A</h2>
+            <p>
+                La opción Z-A organiza los datos de forma descendente.
+            </p>
+            <ul>
+                <li>Texto: de la Z a la A.</li>
+                <li>Números: del mayor al menor.</li>
+                <li>Fechas: de la más reciente a la más antigua.</li>
+            </ul>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-ordenar3.png">
+        </div>
+    </div>
+
+
+    <div class="card-info fila">
+        <div class="texto">
+            <h2>Pasos para ordenar datos en Excel</h2>
+            <ol>
+                <li>Seleccionar la columna con los datos.</li>
+                <li>Ir a la pestaña <b>Inicio</b>.</li>
+                <li>Hacer clic en <b>Ordenar y filtrar</b>.</li>
+                <li>Elegir A-Z o Z-A.</li>
+            </ol>
+        </div>
+
+        <div class="imagen">
+            <img src="excel-ordenar4.jpg">
+        </div>
+    </div>
+<div class="medio">
+
+        <div class="card">
+            <h3>📹 Video educativo</h3>
+            <iframe 
+             src="https://player.vimeo.com/video/1161205015?badge=0&autopause=0"
+             frameborder="0" 
+             allow="autoplay; fullscreen; picture-in-picture"
+             title="Módulo 5">
+            </iframe>
+
+        </div>
+
+        <div class="card juego-grande">
+            <h3>🎮 Juego interactivo</h3>
+            <iframe src="https://scratch.mit.edu/projects/1270808717/embed" 
+             allowtransparency="true" 
+             frameborder="0" 
+             scrolling="no" 
+             allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</div>
+
+
+
+
+</section>
+<script>
+function mostrarModulo(numero) {
+    const modulos = document.querySelectorAll(".modulo");
+    const botones = document.querySelectorAll(".submenu-esquina button");
+
+    modulos.forEach(m => m.style.display = "none");
+    botones.forEach(b => b.classList.remove("activo"));
+
+    document.getElementById("modulo" + numero).style.display = "block";
+    botones[numero - 1].classList.add("activo");
+
+    document.body.classList.remove("azul","rojo","celeste");
+    document.body.classList.add("verde");
+}
+</script>
+</body>
+</html>
